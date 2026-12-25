@@ -21,4 +21,4 @@ Cả ba thẻ nằm trên cùng một hàng và có chiều rộng bằng nhau.
 
 ## 3. Giải thích
 
-**- Nhận xét:**Các thẻ trong cùng một hàng có chiều cao bằng nhau nhờ thuộc tính `align-items: stretch` mặc định của Flexbox. Thuộc tính này tự động kéo giãn các thẻ theo chiều cao của thẻ cao nhất trong hàng. Vì vậy, không cần đặt `height` riêng cho từng thẻ.
+**- Nhận xét:** Các thẻ trong cùng một hàng có chiều cao bằng nhau nhờ thuộc tính `align-items: stretch` mặc định của Flexbox. Thuộc tính này tự động kéo giãn các thẻ theo chiều cao của thẻ cao nhất trong hàng. Vì vậy, không cần đặt `height` riêng cho từng thẻ.
